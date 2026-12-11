@@ -6,7 +6,7 @@ class DemoBubble
     {
        for(int i=0;i<n-1;i++)
        {
-          //i becomes 0 we can't j=0 to i-1 that why write n-i-1
+          //last i elements are already sorted, so compare only up to n-i-1
           for(int j=0;j<n-i-1;j++)
           {
              if(arr[j]>arr[j+1])
