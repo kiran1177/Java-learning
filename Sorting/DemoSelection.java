@@ -4,7 +4,7 @@ class DemoSelection
 {
     public void selection_sort(int[] arr, int n)
     {
-        //check mini values ,then swap it
+        //scan the rest of the array for a smaller value and swap the minimum with arr[i]
         for(int i=0;i<n-1;i++)
         {
             int mini=i;
@@ -13,7 +13,7 @@ class DemoSelection
             {
                if(arr[j]<arr[mini])
                {
-                    mini=j;//foind out mini elements
+                    mini=j;//found out mini elements
                }
 
             }
