@@ -45,6 +45,14 @@ Practical programs demonstrating recursive function calls and problem-solving te
 - Understanding the Order of Recursive Calls
 - Generating Subsequences Using Recursion and Backtracking
 
+### 4. Sorting Algorithms
+
+Practical Java implementations demonstrating different sorting techniques to understand how elements are arranged in an array.
+
+- Bubble Sort
+- Selection Sort
+- Insertion Sort
+
 ## Repository Objectives
 
 - Practise Java concepts through hands-on programming.
@@ -59,7 +67,7 @@ Practical programs demonstrating recursive function calls and problem-solving te
 - **Development Tools:** JDK and VS Code
 - **Version Control:** Git and GitHub
 
-##  Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -89,12 +97,13 @@ Replace `FileName.java` with the source filename and `ClassName` with the class 
 ```text
 Java-learning/
 ├── oop-concepts/
-├── thread/
-├── recursion/
+├── Thread/
+├── Recursion/
+├── Sorting/
 └── README.md
 ```
 
-*Note: Ensure that the folder names above match the actual folder names in your repository.*
+*Note: The repository structure may expand as more Java concepts and programs are added.*
 
 ## Contributions
 
