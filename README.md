@@ -53,6 +53,14 @@ Practical Java implementations demonstrating different sorting techniques to und
 - Selection Sort
 - Insertion Sort
 
+ ### 5. Arrays
+
+Practical Java implementations covering array operations and problem-solving techniques.
+
+- Linear Search
+- Move Zeros to End
+- Left Rotation of an Array
+
 ## Repository Objectives
 
 - Practise Java concepts through hands-on programming.
